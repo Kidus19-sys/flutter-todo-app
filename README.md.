@@ -1,0 +1,44 @@
+
+# Flutter Todo App
+
+## Project Description
+A simple two-screen Todo List application built with Flutter and Dart.
+
+The application allows users to create, view, edit, complete, and delete tasks.
+
+## Features
+- Add new todos.
+- Edit existing todos.
+- Delete todos with an Undo option.
+- Mark tasks as completed.
+- Display due dates.
+- Add optional notes.
+- Light and dark themes.
+- Animated screen transitions.
+- Navigation using named routes.
+- Todo not found screen for invalid IDs.
+
+## Technologies Used
+- Flutter
+- Dart
+- Material Design
+- ChangeNotifier for state management
+
+## AI Usage
+AI tools were used as learning and development assistance during this project.
+
+They helped explain Flutter concepts, identify coding errors, and improve the application structure.
+
+I reviewed, tested, and adjusted the generated code to understand how the application works.
+
+AI was used as a supporting tool, while I remained responsible for testing and understanding the implementation.
+
+## How to Run
+1. Install Flutter SDK.
+2. Clone this repository.
+3. Open the project in VS Code or Android Studio.
+4. Run `flutter pub get`.
+5. Run `flutter run`.
+
+## Developer
+Kidus Alemayehu
